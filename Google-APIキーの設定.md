@@ -17,6 +17,7 @@ Google API キーの取得するためには、計測する GA アカウント�
     - 名前: 任意
     - 承認済みの JavaScript 生成元: `https://www.example.com`
     - 承認済みのリダイレクト URI:  `https://www.example.com/wp-admin/options-general.php?page=sga_ranking`
+
     ※ `https://www.example.com` の箇所は各環境の URL にあわせる
 5. 完了後は以下の2つの文字列が表示されるので、控えてください。
     - クライアントID
