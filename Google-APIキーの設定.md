@@ -12,11 +12,11 @@ Google API キーの取得するためには、計測する GA アカウント�
     - Analytics Reporting API
 
 3. 認証情報から認証情報の作成を選択し、「OAuthクライアントID」を選択します
-4. 作成以下の通り入力してください
+4. 作成以下の通り入力・表示されているかを確認してください。
     - アプリケーションの種類: 「Webアプリケーション」を選択
     - 名前: 任意
     - 承認済みの JavaScript 生成元: `https://www.example.com`
-    - 承認済みのリダイレクト URI:  `https://www.example.com/wp-admin/options-general.php?page=sga_ranking`
+    - 承認済みのリダイレクト URI:  `https://www.example.com/wp-admin/options-general.php?gapiwp-analytics`
 
     ※ `https://www.example.com` の箇所は各環境の URL にあわせる
 5. 完了後は以下の2つの文字列が表示されるので、控えてください。
