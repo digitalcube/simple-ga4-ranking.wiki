@@ -8,7 +8,7 @@ Google API キーの取得するためには、計測する GA アカウント�
 1. Google Cloud Platform で新規プロジェクト作成します。
 2. APIとサービスへ進み、ライブラリをクリックする。
 以下の2つを有効にしてください。
-    - Google Analytics API
+    - Analytics Data API
     - Analytics Reporting API
 
 3. 認証情報から認証情報の作成を選択し、「OAuthクライアントID」を選択します
